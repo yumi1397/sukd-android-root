@@ -3,6 +3,7 @@
  * run as root: /data/local/tmp/sukd &
  */
 #define _GNU_SOURCE
+#include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
