@@ -3,6 +3,7 @@
  * usage: su -c "cmd"   |   su "cmd"   |   su  (interactive single command)
  */
 #define _GNU_SOURCE
+#include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
